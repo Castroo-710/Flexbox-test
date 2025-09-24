@@ -1,0 +1,32 @@
+* {  
+  margin: 0; 
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main-header {
+  background-color: #a3a8a3e8;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 30px;
+   align-items: center;
+
+
+}
+
+.main-nav-list {
+  display: flex;
+  list-style: none;
+  gap:20px;
+}
+
+
+.list-item {
+  color: #000000
+
+}
+
+.list-item:hover {
+  color: #f05454;
+  cursor: pointer;
+}
