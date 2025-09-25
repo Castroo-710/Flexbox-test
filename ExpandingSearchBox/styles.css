@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+ --search-border: #bbb;
+    --search-focus-border: #3a71ca;
+    --search-shadow: rgba(0, 0, 0, 0.2);
+}
+
+.container {
+    width: 80%;
+    min-width: 320px;
+    margin: px30 auto;
+    padding: 20px;
+  
+}
+
+.search-bar {
+    width: 30%;
+    line-height: 2;
+    padding-left: 10px;
+    border: 1px solid var(--search-border);
+    transition: all 0.3s ease-out;
+ 
+}
+
+.search-bar:focus {
+    width: 100%;
+    border-color: var(--search-focus-border);
+    box-shadow: 0 0 5px var(--search-shadow);
+}
+
+.search-bar::placeholder {
+  font-weight: 600;
+}
+
+.search-bar:focus::placeholder {
+ opacity: 0;
+}
